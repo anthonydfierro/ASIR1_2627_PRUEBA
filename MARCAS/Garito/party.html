@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <title>La Guarida Moonwalker | Party</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .hero-moonwalker {
+      background: linear-gradient(135deg, #0b0c10 0%, #1f1135 50%, #0d1b2a 100%);
+      border-bottom: 2px solid #6f42c1;
+    }
+    .fakeimg {
+      height: 220px;
+      background: #2b3035;
+      border: 1px dashed #6f42c1;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .fakeimg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .nav-pills .nav-link.active, .btn-moon {
+      background-color: #6f42c1;
+      border-color: #6f42c1;
+      color: #fff;
+    }
+    .btn-moon:hover {
+      background-color: #59339d;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="p-4 hero-moonwalker text-white text-center">
+  <h1 class="display-5 fw-bold">Próximas Fiestas</h1>
+  <p class="lead mb-0">Sesiones temáticas, DJs residentes y noches inolvidables</p>
+</div>
+
+<nav class="navbar navbar-expand-sm bg-black navbar-dark sticky-top border-bottom border-secondary">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">MOONWALKER POR SIEMPRE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="garito.html">Conocenos</a></li>
+        <li class="nav-item"><a class="nav-link active" href="party.html">Party</a></li>
+        <li class="nav-item"><a class="nav-link" href="carta.html">Carta</a></li>
+        <li class="nav-item"><a class="nav-link" href="entradas.html">Entradas</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <div class="row">
+    <!-- Columna izquierda -->
+    <div class="col-sm-4">
+      <h2>La Guarida</h2>
+      <p class="text-body-secondary">Tu punto de encuentro nocturno</p>
+      <div class="fakeimg mb-3">
+        <img src="https://thumbs.dreamstime.com/b/escenario-interior-de-bar-con-barra-y-taburetes-ambiente-lounge-ia-generadora-fotograf%C3%ADa-archivo-el-un-largo-mostrador-en-las-379608426.jpg" alt="barra">
+      </div>
+      
+      <div class="card bg-body-tertiary border-secondary mt-4">
+        <div class="card-body">
+          <h5 class="card-title">DJs Residentes</h5>
+          <ul class="list-unstyled mb-0 small">
+            <li><strong>DJ Michael Jackson:</strong> Viernes</li>
+            <li><strong>DJ Billie Jean:</strong> Sábados</li>
+            <li><strong>Vinyl Grooves:</strong> Domingos Tardeo</li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 class="mt-4">Explora</h4>
+      <ul class="nav nav-pills flex-column mt-2">
+        <li class="nav-item"><a class="nav-link text-light" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="garito.html">Conoce el Garito</a></li>
+        <li class="nav-item"><a class="nav-link active" href="party.html">Próximas Fiestas</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="carta.html">Carta de Copas</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="entradas.html">Lista y Entradas</a></li>
+      </ul>
+      <hr class="d-sm-none">
+    </div>
+
+    <!-- Columna derecha: Lista de eventos -->
+    <div class="col-sm-8">
+      <h2 class="mb-4">Programación Destacada</h2>
+
+      <!-- Evento 1 -->
+      <div class="card bg-body-tertiary border-secondary mb-4">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="badge" style="background-color: #6f42c1;">EVENTO ESTRELLA</span>
+            <span class="text-body-secondary small">Martes 31 de Diciembre &bull; 23:30h</span>
+          </div>
+          <h4 class="card-title">ESPECIAL FIESTA DE NOCHEVIEJA</h4>
+          <p class="card-text">Despide el año bailando los mayores éxitos de Michael Jackson y los himnos de los 80. Incluye cotillón retro, uvas de la suerte y copa de bienvenida.</p>
+          <a href="entradas.html" class="btn btn-moon btn-sm">Comprar entrada anticipada</a>
+        </div>
+      </div>
+
+      <!-- Evento 2 -->
+      <div class="card bg-body-tertiary border-secondary mb-4">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="badge bg-info text-dark">VIERNES RETRO</span>
+            <span class="text-body-secondary small">Todos los Viernes &bull; 23:00h</span>
+          </div>
+          <h4 class="card-title">THRILLER NIGHTS</h4>
+          <p class="card-text">La noche más oscura y bailable de la semana. Pop, funk, disco y remixes exclusivos en vinilo hasta las 06:30 de la mañana.</p>
+          <a href="entradas.html" class="btn btn-outline-light btn-sm">Apuntarse en lista</a>
+        </div>
+      </div>
+
+      <!-- Evento 3 -->
+      <div class="card bg-body-tertiary border-secondary mb-4">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="badge bg-warning text-dark">SESIÓN TARDEO</span>
+            <span class="text-body-secondary small">Domingos &bull; 18:00h</span>
+          </div>
+          <h4 class="card-title">SUNSET MOONWALK</h4>
+          <p class="card-text">¿No quieres trasnochar? Ven a disfrutar de nuestros cócteles y los mejores clásicos de los 80 desde media tarde.</p>
+          <a href="entradas.html" class="btn btn-outline-light btn-sm">Entrada libre hasta completar aforo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="mt-5 p-4 bg-black text-white text-center border-top border-secondary">
+  <p class="mb-1 fw-bold">La Guarida Moonwalker</p>
+  <p class="small text-body-secondary mb-0">Calle de la Luna, 80 &bull; Prohibida la entrada a menores de 18 años</p>
+</footer>
+
+</body>
+</html>
